@@ -15,6 +15,7 @@ function App() {
 
       <p style={para}>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quos officia minima cumque ab, est similique consequuntur aliquam ad, maiores commodi facilis, incidunt quisquam aliquid corporis ut consectetur. Eligendi, quaerat quidem?Lorem ipsum dolor sit amet consectetur adipisicing elit. Quos officia minima cumque ab, est similique consequuntur aliquam ad, maiores commodi facilis, incidunt quisquam aliquid corporis ut consectetur. Eligendi, quaerat quidem?Lorem ipsum dolor sit amet consectetur adipisicing elit. Quos officia minima cumque ab, est similique consequuntur aliquam ad, maiores commodi facilis, incidunt quisquam aliquid corporis ut consectetur. Eligendi, quaerat quidem?</p> */}
       <nav className="navbar">
+      <nav className="navbar">
         <h1>Logo</h1>
       
 
